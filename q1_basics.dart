@@ -30,3 +30,13 @@ double calcTotal({required  price,required int qty,double? discount}) {
 
   calcTotal(price: price, qty: qty,);
 }
+
+///output
+//ร้าน: Dart Cafe
+//อัตราภาษี (vatRate): 0.07
+//---
+//หมวดเมนู: [เครื่องดื่ม, ของคาว, ของหวาน]
+//จำนวนเมนูทั้งหมด: 4 รายการ
+//ราคาลาเล้: 55 บาท
+//PS D:\Mobile\DartQuiz> 
+
